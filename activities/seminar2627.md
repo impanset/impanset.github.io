@@ -104,12 +104,12 @@ Titles and abstracts below
 <ul>
 <li> <strong> Title </strong>: Boolean valued semantics for infinitary logics (Joint work with Juan Manuel Santiago Suarez) </li>
 <li> <strong> Abstract </strong>: We show that Boolean valued semantics for \( \mathcal{L}_{\infty \omega} \) is sound and complete and generalizes in a natural way many results from first oder logic which are known to fail for Tarski semantics.
-These include (for the moment):
--completeness,
--compactness,
--omitting types,
--interpolation,
--model completeness
+These include (for the moment): <br>
+-completeness, <br>
+-compactness, <br>
+-omitting types,  <br>
+-interpolation, <br>
+-model completeness <br>
 We also outline how these results connect to the forcing machinery, for example the notion of model complete-sentence for infinitary logic is strictly tied with the notion of generic filter from set theory.</li>
 </ul>
 
