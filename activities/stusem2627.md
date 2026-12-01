@@ -29,7 +29,7 @@ permalink: /stusem2627/
    <li> November 17:  No seminar </li>
    <li> November 24: <strong> Starting at 16:15 </strong> Umut presents applications of the extender algebra from section 7 </li>
    <li> December 2: <strong> Wednesday 12-14</strong> Umut finishes section 7 </li>
-   <li> December 8: <strong> normal time </strong> Jan starts a full tutorial on stationary tower forcing following Larson </li>
+   <li> December 8: <strong> usual time </strong> Jan starts a full tutorial on stationary tower forcing following Larson </li>
 
   
 
